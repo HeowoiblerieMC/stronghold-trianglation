@@ -23,3 +23,4 @@ x = x1 + t * dx1
 z = z1 + t * dz1
 
 print(f"Stronghold: X={x:.2f}, Z={z:.2f}")
+
