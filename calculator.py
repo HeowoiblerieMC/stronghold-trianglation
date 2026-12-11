@@ -17,7 +17,7 @@ dz1 = math.cos(r1)
 dx2 = -math.sin(r2)
 dz2 = math.cos(r2)
 
-t = ((x2 - x1) * dz2 - (z2 - z1) * dx2) / (dx1 * dz2 - dz1 * dx)
+t = ((x2 - x1) * dz2 - (z2 - z1) * dx2) / (dx1 * dz2 - dz1 * dx2)
 
 x = x1 + t * dx1
 z = z1 + t * dz1
